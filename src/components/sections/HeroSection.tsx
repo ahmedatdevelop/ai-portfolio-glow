@@ -12,7 +12,7 @@ export const HeroSection = () => {
       <div className="max-w-5xl mx-auto px-6 text-center relative z-10 animate-fade-in">
         <div className="mb-8 flex justify-center">
           <div className="relative">
-            <div className="w-40 h-40 rounded-full bg-gradient-primary p-1 animate-glow-pulse">
+            <div className="w-40 h-40 rounded-full bg-gradient-primary p-1 animate-glow-pulse glow-primary">
               <img
                 src="/lovable-uploads/profile-photo.jpg"
                 alt="AI Engineer Profile"
@@ -34,7 +34,7 @@ export const HeroSection = () => {
 
         <Button
           size="lg"
-          className="gradient-primary text-primary-foreground hover:opacity-90 transition-all hover:scale-105 shadow-xl"
+          className="gradient-primary text-primary-foreground hover:opacity-90 transition-all hover:scale-105 shadow-xl glow-primary"
           onClick={() =>
             document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })
           }
